@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Baloch Fertilizer Agency — Shop Stock Maintenance System</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxOTIgMTkyIj4KPHJlY3Qgd2lkdGg9IjE5MiIgaGVpZ2h0PSIxOTIiIHJ4PSIzOCIgZmlsbD0iIzBmMmUxZiIvPgo8Y2lyY2xlIGN4PSI5NiIgY3k9Ijg4IiByPSI1MiIgZmlsbD0idXJsKCNnKSIvPgo8dGV4dCB4PSI5NiIgeT0iMTA0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iR2VvcmdpYSxzZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSI1MiIgZmlsbD0iIzE0MzAxZiI+QkY8L3RleHQ+CjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPgo8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNlOWM4NzQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNhOTdiMWUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KPC9zdmc+">
+<link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxOTIgMTkyIj4KPHJlY3Qgd2lkdGg9IjE5MiIgaGVpZ2h0PSIxOTIiIHJ4PSIzOCIgZmlsbD0iIzBmMmUxZiIvPgo8Y2lyY2xlIGN4PSI5NiIgY3k9Ijg4IiByPSI1MiIgZmlsbD0idXJsKCNnKSIvPgo8dGV4dCB4PSI5NiIgeT0iMTA0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iR2VvcmdpYSxzZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSI1MiIgZmlsbD0iIzE0MzAxZiI+QkY8L3RleHQ+CjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPgo8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNlOWM4NzQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNhOTdiMWUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KPC9zdmc+">
+<meta name="theme-color" content="#0f2e1f">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Baloch Fertilizer">
+<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22Baloch%20Fertilizer%20Agency%22%2C%22short_name%22%3A%22Baloch%20Fertilizer%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23faf6ea%22%2C%22theme_color%22%3A%22%230f2e1f%22%7D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1b3a2a;
+  --ink-2:#14301f;
+  --paper:#faf6ea;
+  --paper-2:#f2ead6;
+  --gold:#c8992c;
+  --gold-2:#a97b1e;
+  --gold-light:#e9c874;
+  --green-deep:#0f2e1f;
+  --green:#1b5e3a;
+  --green-soft:#e7efe4;
+  --line:#d8c9a3;
+  --red:#a13a2f;
+  --red-bg:#f7e3df;
+  --yellow:#8a6d1a;
+  --yellow-bg:#faf0d0;
+  --ok:#256a45;
+  --ok-bg:#e2f0e5;
+  --shadow: 0 8px 24px rgba(15,46,31,0.12);
+  --radius: 10px;
+  font-size:16px;
+}
+*{box-sizing:border-box;}
+html,body{height:100%;}
+body{
+  margin:0;
+  font-family:'Inter',sans-serif;
+  background:
+    linear-gradient(180deg, rgba(250,246,234,0.0), rgba(250,246,234,0.0)),
+    repeating-linear-gradient(0deg, transparent, transparent 27px, rgba(200,153,44,0.05) 28px);
+  background-color: var(--paper);
+  color: var(--ink);
+}
+h1,h2,h3,h4{ font-family:'Playfair Display', serif; margin:0; color:var(--green-deep); }
+::selection{ background: var(--gold-light); }
+button{ font-family:'Inter',sans-serif; cursor:pointer; }
+input, select{ font-family:'Inter',sans-serif; }
+.hidden{ display:none !important; }
+.mono{ font-family:'JetBrains Mono', monospace; }
+
+/* ---------- LOGIN ---------- */
+#loginScreen{
+  min-height:100vh;
+  background: var(--paper);
+}
+.login-page{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+}
+.login-topbar{
+  width:100%;
+  background: linear-gradient(160deg, var(--green-deep), var(--green) 75%);
+  color:#f4ecd8;
+  padding:34px 20px 40px;
+  text-align:center;
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  box-shadow: 0 6px 18px rgba(15,46,31,0.22);
+}
+.login-topbar::after{
+  content:"";
+  position:absolute; left:16px; right:16px; top:12px; bottom:12px;
+  border:1px solid rgba(232,201,116,0.32);
+  border-radius:10px;
+  pointer-events:none;
+}
+.brand-mark{
+  width:56px;height:56px;border-radius:50%;
+  background: radial-gradient(circle at 35% 30%, var(--gold-light), var(--gold-2));
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Playfair Display',serif; font-weight:800; font-size:22px; color:var(--green-deep);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+.login-topbar h1{ color:#f6efd9; font-size:28px; margin-top:14px; line-height:1.2; }
+.login-topbar p.tag{ color:#cfe0d1; font-size:13.5px; margin-top:8px; letter-spacing:.02em; }
+.login-center{
+  flex:1;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:36px 20px 10px;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(200,153,44,0.10), transparent 40%),
+    radial-gradient(circle at 85% 80%, rgba(27,94,58,0.10), transparent 40%);
+}
+.login-card-centered{
+  width:100%;
+  max-width:400px;
+  background:#fffdf6;
+  border:1px solid var(--line);
+  border-radius:16px;
+  box-shadow: var(--shadow);
+  padding:34px 32px;
+}
+.login-card-centered h2{ font-size:21px; margin-bottom:4px; text-align:center; }
+.login-card-centered .sub{ color:#6b6350; font-size:13px; margin-bottom:20px; text-align:center; }
+.bags-row{
+  display:flex;
+  justify-content:center;
+  align-items:flex-end;
+  padding:6px 20px 26px;
+}
+.bag{ width:78px; margin:0 -10px; filter: drop-shadow(0 6px 10px rgba(15,46,31,0.18)); }
+.bag svg{ width:100%; display:block; }
+.bag-1{ transform: rotate(-6deg) translateY(4px); z-index:1; }
+.bag-2{ transform: translateY(-6px) scale(1.08); z-index:2; }
+.bag-3{ transform: rotate(6deg) translateY(4px); z-index:1; }
+.field{ margin-bottom:16px; }
+.pw-wrap{ position:relative; }
+.pw-wrap input{ padding-right:40px; }
+.pw-toggle{
+  position:absolute; right:6px; top:50%; transform:translateY(-50%);
+  background:none; border:none; padding:6px; cursor:pointer; color:#9a9070;
+  display:flex; align-items:center; justify-content:center; border-radius:6px;
+}
+.pw-toggle:hover{ color:var(--ink-2); background:var(--paper-2); }
+.pw-toggle svg{ width:18px; height:18px; }
+.pw-toggle .i-eye-off{ display:none; }
+.pw-toggle.showing .i-eye{ display:none; }
+.pw-toggle.showing .i-eye-off{ display:block; }
+.field label{ display:block; font-size:12.5px; font-weight:600; color:var(--ink-2); margin-bottom:6px; letter-spacing:.02em; text-transform:uppercase; }
+.field input, .field select{
+  width:100%; padding:11px 13px; border:1px solid var(--line); border-radius:8px;
+  background:#fffef9; font-size:14.5px; color:var(--ink); outline:none;
+  transition: border-color .15s, box-shadow .15s;
+}
+.field input:focus, .field select:focus{ border-color: var(--gold-2); box-shadow: 0 0 0 3px rgba(200,153,44,0.18); }
+.btn{
+  border:none; border-radius:8px; padding:12px 18px; font-weight:600; font-size:14px;
+  transition: transform .1s, box-shadow .15s, background .15s;
+}
+.btn:active{ transform: translateY(1px); }
+.btn-primary{ background: linear-gradient(180deg, var(--green), var(--green-deep)); color:#f4ecd8; width:100%; box-shadow: 0 4px 12px rgba(15,46,31,0.25);}
+.btn-primary:hover{ box-shadow: 0 6px 16px rgba(15,46,31,0.32); }
+.btn-gold{ background: linear-gradient(180deg, var(--gold-light), var(--gold-2)); color:#3a2a05; }
+.btn-outline{ background:transparent; border:1px solid var(--line); color:var(--ink-2); }
+.btn-danger{ background: var(--red); color:#fbe9e6; }
+.btn-sm{ padding:7px 12px; font-size:12.5px; border-radius:6px; }
+.login-toggle{ margin-top:16px; text-align:center; font-size:13px; color:#6b6350; }
+.login-toggle a{ color: var(--gold-2); cursor:pointer; font-weight:600; text-decoration:none; }
+#loginError{ color:var(--red); font-size:13px; margin-top:4px; min-height:16px; }
+
+/* ---------- APP SHELL ---------- */
+#app{ display:none; min-height:100vh; grid-template-columns: 250px 1fr; }
+#app.active{ display:grid; }
+#sidebar{
+  background: linear-gradient(180deg, var(--green-deep), #0c2417);
+  color:#e7ecda; padding:22px 16px; position:sticky; top:0; height:100vh; overflow-y:auto;
+}
+.sb-brand{ display:flex; align-items:center; gap:10px; padding-bottom:18px; border-bottom:1px solid rgba(232,201,116,0.18); margin-bottom:16px; }
+.sb-brand .brand-mark{ width:38px; height:38px; font-size:16px; }
+.sb-brand div h3{ color:#f2e8c9; font-size:15px; line-height:1.2; }
+.sb-brand div span{ font-size:10.5px; color:#9db99e; letter-spacing:.06em; text-transform:uppercase; }
+.nav-item{
+  display:flex; align-items:center; gap:11px; padding:10px 12px; border-radius:8px; margin-bottom:3px;
+  font-size:13.8px; color:#cddac0; cursor:pointer; transition: background .15s, color .15s; user-select:none;
+}
+.nav-item svg{ width:17px; height:17px; flex-shrink:0; opacity:.85; }
+.nav-item:hover{ background: rgba(232,201,116,0.09); color:#f5eccb; }
+.nav-item.active{ background: linear-gradient(90deg, rgba(200,153,44,0.28), rgba(200,153,44,0.05)); color:#f9ecc5; border-left:3px solid var(--gold); padding-left:9px; }
+.nav-sep{ height:1px; background:rgba(232,201,116,0.14); margin:12px 0; }
+#main{ padding:26px 30px 60px; overflow-x:hidden; }
+.topbar{ display:flex; align-items:center; justify-content:space-between; margin-bottom:22px; flex-wrap:wrap; gap:12px; }
+.topbar h2{ font-size:24px; }
+.topbar .who{ font-size:13px; color:#6b6350; }
+.topbar .who b{ color:var(--ink-2); }
+
+.view{ display:none; }
+.view.active{ display:block; animation: fadeIn .25s ease; }
+@keyframes fadeIn{ from{opacity:0; transform:translateY(4px);} to{opacity:1; transform:translateY(0);} }
+
+/* cards */
+.cards{ display:grid; grid-template-columns: repeat(auto-fit,minmax(190px,1fr)); gap:16px; margin-bottom:24px; }
+.card{
+  background:#fffef9; border:1px solid var(--line); border-radius: var(--radius); padding:18px;
+  box-shadow: var(--shadow); position:relative; overflow:hidden;
+}
+.card::before{ content:""; position:absolute; top:0; left:0; width:4px; height:100%; background: var(--gold); }
+.card .lbl{ font-size:11.5px; text-transform:uppercase; letter-spacing:.06em; color:#7a715a; margin-bottom:8px; }
+.card .val{ font-family:'Playfair Display', serif; font-size:30px; color:var(--green-deep); font-weight:700; }
+.card.warn::before{ background: var(--yellow); }
+.card.bad::before{ background: var(--red); }
+.card .sub{ font-size:11.5px; color:#8a8265; margin-top:6px; }
+
+.panel{ background:#fffef9; border:1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding:20px; margin-bottom:20px; }
+.panel h3{ font-size:16px; margin-bottom:14px; padding-bottom:10px; border-bottom:1px dashed var(--line); }
+.row-between{ display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; }
+
+.searchbar{ position:relative; max-width:320px; flex:1; min-width:200px; }
+.searchbar input{ width:100%; padding:9px 12px 9px 32px; border:1px solid var(--line); border-radius:8px; font-size:13.5px; background:#fffef9; }
+.searchbar svg{ position:absolute; left:9px; top:9px; width:15px; height:15px; opacity:.55; }
+
+table{ width:100%; border-collapse: collapse; font-size:13.6px; }
+thead th{
+  text-align:left; padding:10px 12px; background: var(--green-soft); color: var(--green-deep);
+  font-size:11.5px; text-transform:uppercase; letter-spacing:.05em; border-bottom:2px solid var(--line);
+}
+tbody td{ padding:11px 12px; border-bottom:1px solid #ece2c6; vertical-align:middle; }
+tbody tr:hover{ background: #fbf6e6; }
+.badge{ display:inline-block; padding:3px 9px; border-radius:20px; font-size:11px; font-weight:700; letter-spacing:.02em; }
+.badge.ok{ background:var(--ok-bg); color:var(--ok); }
+.badge.warn{ background:var(--yellow-bg); color:var(--yellow); }
+.badge.bad{ background:var(--red-bg); color:var(--red); }
+.actions-cell{ display:flex; gap:6px; flex-wrap:wrap; }
+.icon-btn{
+  border:1px solid var(--line); background:#fff; border-radius:6px; padding:6px 9px; font-size:12px;
+  color:var(--ink-2); display:inline-flex; align-items:center; gap:5px;
+}
+.icon-btn:hover{ background: var(--paper-2); }
+.icon-btn.add{ color:var(--ok); border-color:#bcd9c3; }
+.icon-btn.minus{ color:var(--red); border-color:#e6c3bd; }
+.icon-btn.edit{ color:var(--gold-2); border-color:#e6d4a3; }
+.icon-btn.del{ color:var(--red); }
+
+.empty-state{ text-align:center; padding:34px 10px; color:#8a8265; font-size:14px; }
+
+.modal-overlay{
+  position:fixed; inset:0; background:rgba(15,30,20,0.45); display:flex; align-items:center; justify-content:center;
+  z-index:1000; padding:20px;
+}
+.modal{
+  background:#fffef9; border-radius:12px; width:100%; max-width:420px; padding:24px; box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+  border:1px solid var(--line);
+}
+.modal h3{ margin-bottom:14px; font-size:18px; }
+.modal .field{ margin-bottom:14px; }
+.modal-actions{ display:flex; gap:10px; justify-content:flex-end; margin-top:6px; }
+
+.toast-wrap{ position:fixed; bottom:22px; right:22px; z-index:1200; display:flex; flex-direction:column; gap:8px; }
+.toast{
+  background: var(--green-deep); color:#f4ecd8; padding:12px 16px; border-radius:8px; font-size:13.5px;
+  box-shadow: var(--shadow); border-left:4px solid var(--gold); animation: fadeIn .2s ease;
+}
+.toast.err{ border-left-color: var(--red); background:#3a1712; }
+
+.grid-2{ display:grid; grid-template-columns: 1fr 1fr; gap:16px; }
+.grid-3{ display:grid; grid-template-columns: repeat(3,1fr); gap:12px; }
+@media (max-width: 900px){
+  #app.active{ grid-template-columns: 1fr; }
+  #sidebar{ position:relative; height:auto; }
+  .grid-2, .grid-3{ grid-template-columns:1fr; }
+  .login-topbar{ padding:26px 16px 32px; }
+  .login-card-centered{ padding:26px 22px; }
+  .bag{ width:58px; }
+}
+.pill{ display:inline-block; padding:3px 10px; border-radius:20px; font-size:11px; background:var(--paper-2); border:1px solid var(--line); color:var(--ink-2); font-weight:600; }
+.small-muted{ font-size:12px; color:#8a8265; }
+.divider-label{ font-size:11px; text-transform:uppercase; letter-spacing:.08em; color:#8a8265; margin:18px 0 10px; }
+.logo-preview{ width:52px; height:52px; border-radius:10px; object-fit:cover; border:1px solid var(--line); }
+@media print{
+  #sidebar, .topbar .btn, .no-print, #logoutBtn{ display:none !important; }
+  #main{ padding:0; }
+  body{ background:#fff; }
+  .panel{ box-shadow:none; border:1px solid #999; }
+}
+</style>
+</head>
+<body>
+
+<!-- ================= LOGIN SCREEN ================= -->
+<div id="loginScreen">
+  <div class="login-page">
+    <div class="login-topbar">
+      <div class="brand-mark">BF</div>
+      <h1 id="brandShopName">Baloch Fertilizer Agency</h1>
+      <p class="tag">Shop Stock Maintenance System</p>
+    </div>
+
+    <div class="login-center">
+      <div class="login-card-centered">
+        <div id="loginPane">
+          <h2>Sign in</h2>
+          <div class="sub">Enter your username and password to open the register.</div>
+          <div class="field">
+            <label>Username</label>
+            <input type="text" id="loginUsername" autocomplete="username" placeholder="">
+          </div>
+          <div class="field">
+            <label>Password</label>
+            <div class="pw-wrap">
+              <input type="password" id="loginPassword" autocomplete="current-password">
+              <button type="button" class="pw-toggle" onclick="togglePwVisibility(this)" aria-label="Show or hide password">
+                <svg class="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"/><circle cx="12" cy="12" r="3"/></svg>
+                <svg class="i-eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.94 17.94A10.94 10.94 0 0112 19c-7 0-11-7-11-7a21.6 21.6 0 015.06-6.06M9.9 4.24A10.94 10.94 0 0112 4c7 0 11 7 11 7a21.6 21.6 0 01-3.22 4.31M14.12 14.12a3 3 0 11-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
+              </button>
+            </div>
+          </div>
+          <div id="loginError"></div>
+          <button class="btn btn-primary" onclick="handleLogin()">Sign In</button>
+          <div class="login-toggle">New shop setup? <a onclick="toggleAuthPane(true)">Create the first admin account</a></div>
+        </div>
+        <div id="signupPane" class="hidden">
+          <h2>Create Admin Account</h2>
+          <div class="sub">This creates the first user for this shop (up to 6 users total).</div>
+          <div class="field"><label>Full Name</label><input type="text" id="suFullname" placeholder="Your name"></div>
+          <div class="field"><label>Username</label><input type="text" id="suUsername" placeholder="Choose a username"></div>
+          <div class="field"><label>Password</label><div class="pw-wrap">
+          <input type="password" id="suPassword" placeholder="Choose a password">
+          <button type="button" class="pw-toggle" onclick="togglePwVisibility(this)" aria-label="Show or hide password">
+            <svg class="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"/><circle cx="12" cy="12" r="3"/></svg>
+            <svg class="i-eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.94 17.94A10.94 10.94 0 0112 19c-7 0-11-7-11-7a21.6 21.6 0 015.06-6.06M9.9 4.24A10.94 10.94 0 0112 4c7 0 11 7 11 7a21.6 21.6 0 01-3.22 4.31M14.12 14.12a3 3 0 11-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
+          </button>
+        </div></div>
+          <div id="signupError" style="color:var(--red);font-size:13px;margin-bottom:10px;min-height:16px;"></div>
+          <button class="btn btn-gold" onclick="handleSignup()">Create Account &amp; Sign In</button>
+          <div class="login-toggle">Already have an account? <a onclick="toggleAuthPane(false)">Back to sign in</a></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bags-row" aria-hidden="true">
+      <div class="bag bag-1">
+        <svg viewBox="0 0 90 100" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 18 Q45 2 78 18 L82 88 Q45 100 8 88 Z" fill="url(#g1)" stroke="#5c4517" stroke-width="2"/>
+          <path d="M30 18 Q45 8 60 18" fill="none" stroke="#5c4517" stroke-width="2"/>
+          <rect x="16" y="40" width="58" height="34" rx="3" fill="#fdf6e3" stroke="#5c4517" stroke-width="1.4"/>
+          <text x="45" y="60" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" font-weight="700" fill="#1b5e3a">UREA</text>
+          <defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a6b44"/><stop offset="1" stop-color="#0f2e1f"/></linearGradient></defs>
+        </svg>
+      </div>
+      <div class="bag bag-2">
+        <svg viewBox="0 0 90 100" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 18 Q45 2 78 18 L82 88 Q45 100 8 88 Z" fill="url(#g2)" stroke="#5c4517" stroke-width="2"/>
+          <path d="M30 18 Q45 8 60 18" fill="none" stroke="#5c4517" stroke-width="2"/>
+          <rect x="16" y="40" width="58" height="34" rx="3" fill="#fdf6e3" stroke="#5c4517" stroke-width="1.4"/>
+          <text x="45" y="60" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" font-weight="700" fill="#a97b1e">DAP</text>
+          <defs><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4af37"/><stop offset="1" stop-color="#8a6816"/></linearGradient></defs>
+        </svg>
+      </div>
+      <div class="bag bag-3">
+        <svg viewBox="0 0 90 100" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 18 Q45 2 78 18 L82 88 Q45 100 8 88 Z" fill="url(#g3)" stroke="#5c4517" stroke-width="2"/>
+          <path d="M30 18 Q45 8 60 18" fill="none" stroke="#5c4517" stroke-width="2"/>
+          <rect x="16" y="40" width="58" height="34" rx="3" fill="#fdf6e3" stroke="#5c4517" stroke-width="1.4"/>
+          <text x="45" y="58" text-anchor="middle" font-family="Inter,sans-serif" font-size="10.5" font-weight="700" fill="#1b5e3a">SARSABZ</text>
+          <defs><linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a6b44"/><stop offset="1" stop-color="#0f2e1f"/></linearGradient></defs>
+        </svg>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= MAIN APP ================= -->
+<div id="app">
+  <div id="sidebar">
+    <div class="sb-brand">
+      <div class="brand-mark" id="sbLogo">BF</div>
+      <div>
+        <h3 id="sbShopName">Baloch Fertilizer</h3>
+        <span>Stock Register</span>
+      </div>
+    </div>
+    <div class="nav-item active" data-view="dashboard" onclick="showView('dashboard')">📊 <span>Dashboard</span></div>
+    <div class="nav-item" data-view="fertilizer" onclick="showView('fertilizer')">🌾 <span>Fertilizer Stock</span></div>
+    <div class="nav-item" data-view="pesticide" onclick="showView('pesticide')">🧪 <span>Pesticides Stock</span></div>
+    <div class="nav-item" data-view="purchase" onclick="showView('purchase')">📥 <span>Purchase Stock</span></div>
+    <div class="nav-item" data-view="sales" onclick="showView('sales')">📤 <span>Sales Stock</span></div>
+    <div class="nav-item" data-view="history" onclick="showView('history')">🕒 <span>History</span></div>
+    <div class="nav-item" data-view="reports" onclick="showView('reports')">📑 <span>Reports</span></div>
+    <div class="nav-item" data-view="users" id="navUsers" onclick="showView('users')">👥 <span>Users</span></div>
+    <div class="nav-item" data-view="settings" onclick="showView('settings')">⚙️ <span>Settings</span></div>
+    <div class="nav-sep"></div>
+    <div class="nav-item" id="logoutBtn" onclick="handleLogout()">🚪 <span>Logout</span></div>
+  </div>
+
+  <div id="main">
+    <div class="topbar">
+      <h2 id="viewTitle">Dashboard</h2>
+      <div class="who">Signed in as <b id="whoName">—</b> &nbsp;<span class="pill" id="whoRole">admin</span></div>
+    </div>
+
+    <!-- DASHBOARD -->
+    <div class="view active" id="view-dashboard">
+      <div class="cards" id="dashCards"></div>
+      <div class="grid-2">
+        <div class="panel">
+          <h3>Stock Overview</h3>
+          <div id="stockBars"></div>
+        </div>
+        <div class="panel">
+          <h3>Today's Activity</h3>
+          <div id="todayActivity"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FERTILIZER -->
+    <div class="view" id="view-fertilizer">
+      <div class="panel">
+        <div class="row-between" style="margin-bottom:14px;">
+          <div class="searchbar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="text" id="fertSearch" placeholder="Search fertilizer products…" oninput="renderProductTable('fertilizer')">
+          </div>
+          <button class="btn btn-gold btn-sm" onclick="openProductModal('fertilizer')">+ Add Product</button>
+        </div>
+        <div style="overflow-x:auto;">
+          <table><thead><tr><th>Code</th><th>Product Name</th><th>Current Stock (bags)</th><th>Status</th><th>Actions</th></tr></thead>
+          <tbody id="fertBody"></tbody></table>
+        </div>
+      </div>
+    </div>
+
+    <!-- PESTICIDE -->
+    <div class="view" id="view-pesticide">
+      <div class="panel">
+        <div class="row-between" style="margin-bottom:14px;">
+          <div class="searchbar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="text" id="pestSearch" placeholder="Search pesticide products…" oninput="renderProductTable('pesticide')">
+          </div>
+          <button class="btn btn-gold btn-sm" onclick="openProductModal('pesticide')">+ Add Product</button>
+        </div>
+        <div style="overflow-x:auto;">
+          <table><thead><tr><th>Code</th><th>Product Name</th><th>Current Stock</th><th>Status</th><th>Actions</th></tr></thead>
+          <tbody id="pestBody"></tbody></table>
+        </div>
+      </div>
+    </div>
+
+    <!-- PURCHASE -->
+    <div class="view" id="view-purchase">
+      <div class="panel" style="max-width:520px;">
+        <h3>Record a Purchase (Stock In)</h3>
+        <div class="field"><label>Product</label>
+          <select id="purchaseProduct"></select>
+        </div>
+        <div class="field"><label>Quantity Received</label>
+          <input type="number" id="purchaseQty" min="1" placeholder="e.g. 400">
+        </div>
+        <div class="small-muted" id="purchasePreview" style="margin-bottom:14px;"></div>
+        <button class="btn btn-primary" onclick="doPurchase()">Add to Stock</button>
+      </div>
+    </div>
+
+    <!-- SALES -->
+    <div class="view" id="view-sales">
+      <div class="panel" style="max-width:520px;">
+        <h3>Record a Sale (Stock Out)</h3>
+        <div class="field"><label>Product</label>
+          <select id="salesProduct"></select>
+        </div>
+        <div class="field"><label>Quantity Sold</label>
+          <input type="number" id="salesQty" min="1" placeholder="e.g. 500">
+        </div>
+        <div class="small-muted" id="salesPreview" style="margin-bottom:14px;"></div>
+        <button class="btn btn-primary" onclick="doSale()">Deduct from Stock</button>
+      </div>
+    </div>
+
+    <!-- HISTORY -->
+    <div class="view" id="view-history">
+      <div class="panel">
+        <div class="row-between" style="margin-bottom:14px;">
+          <div class="searchbar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="text" id="histSearch" placeholder="Search by product or user…" oninput="renderHistory()">
+          </div>
+          <select id="histFilter" onchange="renderHistory()" style="padding:8px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px;">
+            <option value="all">All Actions</option>
+            <option value="Purchase">Purchases</option>
+            <option value="Sale">Sales</option>
+            <option value="Adjust">Adjustments</option>
+            <option value="Create">Product Added</option>
+          </select>
+        </div>
+        <div style="overflow-x:auto;">
+        <table><thead><tr><th>Date</th><th>Time</th><th>User</th><th>Product</th><th>Action</th><th>Qty</th><th>Resulting Stock</th></tr></thead>
+        <tbody id="histBody"></tbody></table>
+        </div>
+      </div>
+    </div>
+
+    <!-- REPORTS -->
+    <div class="view" id="view-reports">
+      <div class="panel">
+        <h3>Generate Report</h3>
+        <div class="row-between" style="margin-bottom:16px;">
+          <select id="reportRange" onchange="renderReport()" style="padding:9px 12px;border:1px solid var(--line);border-radius:8px;">
+            <option value="daily">Daily (Today)</option>
+            <option value="weekly">Weekly (Last 7 days)</option>
+            <option value="monthly">Monthly (Last 30 days)</option>
+            <option value="yearly">Yearly (Last 365 days)</option>
+            <option value="all">All Time</option>
+          </select>
+          <div style="display:flex; gap:8px;">
+            <button class="btn btn-outline btn-sm no-print" onclick="exportReportCSV()">Export CSV</button>
+            <button class="btn btn-outline btn-sm no-print" onclick="window.print()">Print / Save PDF</button>
+          </div>
+        </div>
+        <div class="cards" id="reportCards"></div>
+        <div style="overflow-x:auto;">
+        <table><thead><tr><th>Product</th><th>Category</th><th>Purchased</th><th>Sold</th><th>Current Stock</th></tr></thead>
+        <tbody id="reportBody"></tbody></table>
+        </div>
+      </div>
+    </div>
+
+    <!-- USERS -->
+    <div class="view" id="view-users">
+      <div class="panel">
+        <div class="row-between" style="margin-bottom:14px;">
+          <h3 style="border:none; margin:0; padding:0;">Manage Users (max 6)</h3>
+          <button class="btn btn-gold btn-sm" onclick="openUserModal()">+ Add User</button>
+        </div>
+        <table><thead><tr><th>Full Name</th><th>Username</th><th>Role</th><th>Actions</th></tr></thead>
+        <tbody id="usersBody"></tbody></table>
+      </div>
+    </div>
+
+    <!-- SETTINGS -->
+    <div class="view" id="view-settings">
+      <div class="grid-2">
+        <div class="panel">
+          <h3>Shop Details</h3>
+          <div class="field"><label>Shop Name</label><input type="text" id="setShopName"></div>
+          <div class="field"><label>Shop Logo (short text, e.g. initials)</label><input type="text" id="setLogoText" maxlength="3"></div>
+          <button class="btn btn-primary" onclick="saveShopSettings()">Save Shop Details</button>
+        </div>
+        <div class="panel">
+          <h3>Change My Password</h3>
+          <div class="field"><label>Current Password</label><div class="pw-wrap">
+            <input type="password" id="curPass">
+            <button type="button" class="pw-toggle" onclick="togglePwVisibility(this)" aria-label="Show or hide password">
+              <svg class="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"/><circle cx="12" cy="12" r="3"/></svg>
+              <svg class="i-eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.94 17.94A10.94 10.94 0 0112 19c-7 0-11-7-11-7a21.6 21.6 0 015.06-6.06M9.9 4.24A10.94 10.94 0 0112 4c7 0 11 7 11 7a21.6 21.6 0 01-3.22 4.31M14.12 14.12a3 3 0 11-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
+            </button>
+          </div></div>
+          <div class="field"><label>New Password</label><div class="pw-wrap">
+            <input type="password" id="newPass">
+            <button type="button" class="pw-toggle" onclick="togglePwVisibility(this)" aria-label="Show or hide password">
+              <svg class="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"/><circle cx="12" cy="12" r="3"/></svg>
+              <svg class="i-eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.94 17.94A10.94 10.94 0 0112 19c-7 0-11-7-11-7a21.6 21.6 0 015.06-6.06M9.9 4.24A10.94 10.94 0 0112 4c7 0 11 7 11 7a21.6 21.6 0 01-3.22 4.31M14.12 14.12a3 3 0 11-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
+            </button>
+          </div></div>
+          <button class="btn btn-primary" onclick="changeMyPassword()">Update Password</button>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>Backup &amp; Restore</h3>
+        <p class="small-muted" style="margin-bottom:14px;">Your data is stored in this browser only. Download a backup regularly, especially before clearing browser data or switching computers.</p>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <button class="btn btn-outline btn-sm" onclick="downloadBackup()">⬇ Download Backup (JSON)</button>
+          <label class="btn btn-outline btn-sm" style="display:inline-flex;align-items:center;">
+            ⬆ Restore from Backup
+            <input type="file" accept=".json" style="display:none" onchange="restoreBackup(event)">
+          </label>
+          <button class="btn btn-danger btn-sm" onclick="resetAllData()">⚠ Reset All Data</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="toast-wrap" id="toastWrap"></div>
+<div id="modalRoot"></div>
+
+<script>
+/* =========================================================
+   Shop Stock Maintenance System
+   Local, browser-based storage (works offline, no server).
+   Storage abstraction: tries window.storage (host-provided),
+   falls back to localStorage automatically.
+========================================================= */
+const StorageLayer = (function(){
+  const hasHostStorage = () => (typeof window.storage !== 'undefined' && window.storage && typeof window.storage.get === 'function');
+  return {
+    async get(key){
+      if(hasHostStorage()){
+        try{ const r = await window.storage.get(key,false); return r ? r.value : null; }catch(e){ /* fall through */ }
+      }
+      const v = localStorage.getItem(key);
+      return v;
+    },
+    async set(key, value){
+      if(hasHostStorage()){
+        try{ await window.storage.set(key, value, false); }catch(e){ /* fall through */ }
+      }
+      localStorage.setItem(key, value);
+    }
+  };
+})();
+
+const DB_KEY = 'ssm_baloch_db_v1';
+let DB = null;
+let currentUser = null;
+
+function uid(prefix){ return prefix + '_' + Math.random().toString(36).slice(2,9) + Date.now().toString(36).slice(-4); }
+
+function defaultDB(){
+  const fertNames = [
+    ["Engro Urea","FER-001"], ["Engro DAP","FER-002"], ["Sona Urea","FER-003"],
+    ["Sona DAP","FER-004"], ["Sarsabz NP","FER-005"], ["Sarsabz CAN","FER-006"],
+    ["Nitro Phos","FER-007"], ["Potash Fertilizer","FER-008"], ["Zinc Sulphate","FER-009"],
+    ["SSP Fertilizer","FER-010"]
+  ];
+  const products = fertNames.map(([name,code]) => ({
+    id: uid('p'), name, code, category:'fertilizer', stock: 3000
+  }));
+  return {
+    settings:{ shopName:"Baloch Fertilizer Agency", logoText:"BF" },
+    users:[ { username:"Ameerbuxlund", password:"Baloch786", role:"admin", fullname:"Ameer Bux" } ],
+    products,
+    history:[]
+  };
+}
+
+async function loadDB(){
+  const raw = await StorageLayer.get(DB_KEY);
+  if(raw){
+    try{ DB = JSON.parse(raw); }catch(e){ DB = defaultDB(); }
+  } else {
+    DB = defaultDB();
+    await saveDB();
+  }
+}
+async function saveDB(){
+  await StorageLayer.set(DB_KEY, JSON.stringify(DB));
+}
+
+function togglePwVisibility(btn){
+  const wrap = btn.closest('.pw-wrap');
+  const input = wrap.querySelector('input');
+  const showing = input.type === 'text';
+  input.type = showing ? 'password' : 'text';
+  btn.classList.toggle('showing', !showing);
+}
+
+function toast(msg, isErr){
+  const wrap = document.getElementById('toastWrap');
+  const t = document.createElement('div');
+  t.className = 'toast' + (isErr ? ' err' : '');
+  t.textContent = msg;
+  wrap.appendChild(t);
+  setTimeout(()=>{ t.style.opacity='0'; t.style.transition='opacity .3s'; setTimeout(()=>t.remove(),300); }, 2600);
+}
+
+function nowParts(){
+  const d = new Date();
+  const date = d.toISOString().slice(0,10);
+  const time = d.toTimeString().slice(0,5);
+  return {d, date, time};
+}
+
+function logHistory(product, action, qty, resultingStock){
+  const {date,time} = nowParts();
+  DB.history.unshift({
+    id: uid('h'), date, time,
+    user: currentUser ? currentUser.username : 'system',
+    product: product, action, qty, resultingStock
+  });
+}
+
+/* ---------------- AUTH ---------------- */
+function toggleAuthPane(showSignup){
+  document.getElementById('loginPane').classList.toggle('hidden', showSignup);
+  document.getElementById('signupPane').classList.toggle('hidden', !showSignup);
+  document.getElementById('loginError').textContent='';
+  document.getElementById('signupError').textContent='';
+}
+
+async function handleLogin(){
+  const u = document.getElementById('loginUsername').value.trim();
+  const p = document.getElementById('loginPassword').value;
+  const err = document.getElementById('loginError');
+  const found = DB.users.find(x => x.username.toLowerCase() === u.toLowerCase() && x.password === p);
+  if(!found){ err.textContent = 'Incorrect username or password.'; return; }
+  err.textContent='';
+  currentUser = found;
+  enterApp();
+}
+
+async function handleSignup(){
+  const fullname = document.getElementById('suFullname').value.trim();
+  const username = document.getElementById('suUsername').value.trim();
+  const password = document.getElementById('suPassword').value;
+  const err = document.getElementById('signupError');
+  if(!fullname || !username || !password){ err.textContent = 'Please fill in all fields.'; return; }
+  if(DB.users.find(x=>x.username.toLowerCase()===username.toLowerCase())){ err.textContent='Username already exists.'; return; }
+  if(DB.users.length >= 6){ err.textContent = 'Maximum of 6 users reached.'; return; }
+  const role = DB.users.length === 0 ? 'admin' : 'staff';
+  DB.users.push({username, password, role, fullname});
+  await saveDB();
+  currentUser = DB.users.find(x=>x.username===username);
+  enterApp();
+  toast('Account created. Welcome, ' + fullname + '!');
+}
+
+function handleLogout(){
+  currentUser = null;
+  document.getElementById('app').classList.remove('active');
+  document.getElementById('loginScreen').style.display='flex';
+  document.getElementById('loginUsername').value='';
+  document.getElementById('loginPassword').value='';
+  toggleAuthPane(false);
+}
+
+function enterApp(){
+  document.getElementById('loginScreen').style.display='none';
+  document.getElementById('app').classList.add('active');
+  document.getElementById('whoName').textContent = currentUser.fullname || currentUser.username;
+  document.getElementById('whoRole').textContent = currentUser.role;
+  document.getElementById('navUsers').style.display = currentUser.role === 'admin' ? 'flex' : 'none';
+  applyShopBranding();
+  showView('dashboard');
+}
+
+/* ---------------- NAV / VIEWS ---------------- */
+function showView(name){
+  document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));
+  document.getElementById('view-'+name).classList.add('active');
+  document.querySelectorAll('.nav-item[data-view]').forEach(n=>n.classList.toggle('active', n.dataset.view===name));
+  const titles = {dashboard:'Dashboard', fertilizer:'Fertilizer Stock', pesticide:'Pesticides Stock',
+    purchase:'Purchase Stock', sales:'Sales Stock', history:'Stock History', reports:'Reports',
+    users:'User Management', settings:'Settings'};
+  document.getElementById('viewTitle').textContent = titles[name] || name;
+  if(name==='dashboard') renderDashboard();
+  if(name==='fertilizer') renderProductTable('fertilizer');
+  if(name==='pesticide') renderProductTable('pesticide');
+  if(name==='purchase') renderTxnForm('purchase');
+  if(name==='sales') renderTxnForm('sales');
+  if(name==='history') renderHistory();
+  if(name==='reports') renderReport();
+  if(name==='users') renderUsers();
+  if(name==='settings') renderSettings();
+}
+
+/* ---------------- STOCK STATUS ---------------- */
+function stockStatus(stock){
+  if(stock <= 0) return {label:'Out of Stock', cls:'bad'};
+  if(stock < 20) return {label:'Critical', cls:'bad'};
+  if(stock < 100) return {label:'Low Stock', cls:'warn'};
+  return {label:'In Stock', cls:'ok'};
+}
+
+/* ---------------- DASHBOARD ---------------- */
+function renderDashboard(){
+  const totalProducts = DB.products.length;
+  const totalStock = DB.products.reduce((a,p)=>a+p.stock,0);
+  const low = DB.products.filter(p=>p.stock>0 && p.stock<100).length;
+  const out = DB.products.filter(p=>p.stock<=0).length;
+  const {date} = nowParts();
+  const todayCount = DB.history.filter(h=>h.date===date).length;
+
+  const cards = [
+    {lbl:'Total Products', val: totalProducts, cls:''},
+    {lbl:'Total Stock (units)', val: totalStock.toLocaleString(), cls:''},
+    {lbl:'Low Stock Products', val: low, cls: low>0 ? 'warn':''},
+    {lbl:'Out of Stock', val: out, cls: out>0 ? 'bad':''},
+    {lbl:'Logged-in User', val: currentUser.fullname || currentUser.username, cls:''},
+    {lbl:"Today's Activity", val: todayCount, cls:''}
+  ];
+  document.getElementById('dashCards').innerHTML = cards.map(c=>`
+    <div class="card ${c.cls}"><div class="lbl">${c.lbl}</div><div class="val" style="font-size:${typeof c.val==='string' && c.val.length>10 ? '18px':'30px'}">${c.val}</div></div>
+  `).join('');
+
+  const maxStock = Math.max(...DB.products.map(p=>p.stock), 1);
+  document.getElementById('stockBars').innerHTML = DB.products.slice(0,10).map(p=>{
+    const pct = Math.max(3, Math.round((p.stock/maxStock)*100));
+    const st = stockStatus(p.stock);
+    const barColor = st.cls==='bad' ? 'var(--red)' : st.cls==='warn' ? 'var(--yellow)' : 'var(--green)';
+    return `<div style="margin-bottom:10px;">
+      <div style="display:flex;justify-content:space-between;font-size:12.5px;margin-bottom:4px;">
+        <span>${escapeHtml(p.name)}</span><span class="mono">${p.stock}</span>
+      </div>
+      <div style="background:#efe6cc;border-radius:6px;height:9px;overflow:hidden;">
+        <div style="width:${pct}%;height:100%;background:${barColor};"></div>
+      </div>
+    </div>`;
+  }).join('') || '<div class="empty-state">No products yet.</div>';
+
+  const todays = DB.history.filter(h=>h.date===date).slice(0,8);
+  document.getElementById('todayActivity').innerHTML = todays.length ? todays.map(h=>`
+    <div style="display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed var(--line);font-size:13px;">
+      <span>${actionIcon(h.action)} <b>${escapeHtml(h.product)}</b> — ${h.action} ${h.qty ? '('+h.qty+')' : ''}</span>
+      <span class="small-muted">${h.time} · ${escapeHtml(h.user)}</span>
+    </div>
+  `).join('') : '<div class="empty-state">No activity recorded today.</div>';
+}
+function actionIcon(a){ return a==='Purchase' ? '📥' : a==='Sale' ? '📤' : a==='Create' ? '➕' : '✏️'; }
+function escapeHtml(s){ return String(s).replace(/[&<>"']/g, m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m])); }
+
+/* ---------------- PRODUCT TABLES ---------------- */
+function renderProductTable(category){
+  const bodyId = category==='fertilizer' ? 'fertBody' : 'pestBody';
+  const searchId = category==='fertilizer' ? 'fertSearch' : 'pestSearch';
+  const q = (document.getElementById(searchId).value || '').toLowerCase();
+  const items = DB.products.filter(p=>p.category===category && (p.name.toLowerCase().includes(q) || p.code.toLowerCase().includes(q)));
+  const body = document.getElementById(bodyId);
+  if(items.length===0){
+    body.innerHTML = `<tr><td colspan="5"><div class="empty-state">No products found. ${category==='pesticide' ? 'Use "Add Product" to start this section.' : ''}</div></td></tr>`;
+    return;
+  }
+  body.innerHTML = items.map(p=>{
+    const st = stockStatus(p.stock);
+    return `<tr>
+      <td class="mono">${escapeHtml(p.code)}</td>
+      <td>${escapeHtml(p.name)}</td>
+      <td class="mono">${p.stock}</td>
+      <td><span class="badge ${st.cls}">${st.label}</span></td>
+      <td><div class="actions-cell">
+        <button class="icon-btn add" onclick="quickAdjust('${p.id}',1)">+ Add</button>
+        <button class="icon-btn minus" onclick="quickAdjust('${p.id}',-1)">− Minus</button>
+        <button class="icon-btn edit" onclick="openProductModal('${p.category}','${p.id}')">Edit</button>
+        <button class="icon-btn del" onclick="deleteProduct('${p.id}')">Delete</button>
+      </div></td>
+    </tr>`;
+  }).join('');
+}
+
+function quickAdjust(productId, direction){
+  const p = DB.products.find(x=>x.id===productId);
+  if(!p) return;
+  const word = direction>0 ? 'add' : 'subtract';
+  showPromptModal(`${direction>0?'Add to':'Subtract from'} "${p.name}"`, 'Quantity', async (val)=>{
+    const qty = parseInt(val,10);
+    if(!qty || qty<=0){ toast('Please enter a valid quantity.', true); return; }
+    if(direction<0 && qty > p.stock){ toast('Cannot reduce below zero. Current stock: '+p.stock, true); return; }
+    p.stock += direction*qty;
+    logHistory(p.name, 'Adjust', direction>0?qty:-qty, p.stock);
+    await saveDB();
+    renderProductTable(p.category);
+    renderDashboard();
+    toast(`${p.name}: ${direction>0?'added':'subtracted'} ${qty}. New stock: ${p.stock}`);
+  });
+}
+
+async function deleteProduct(productId){
+  const p = DB.products.find(x=>x.id===productId);
+  if(!p) return;
+  showConfirmModal(`Delete "${p.name}"? This cannot be undone (history is kept).`, async ()=>{
+    DB.products = DB.products.filter(x=>x.id!==productId);
+    logHistory(p.name, 'Adjust', 0, 0);
+    await saveDB();
+    renderProductTable(p.category);
+    renderDashboard();
+    refillSelects();
+    toast(`Deleted "${p.name}".`);
+  });
+}
+
+function openProductModal(category, productId){
+  const editing = !!productId;
+  const p = editing ? DB.products.find(x=>x.id===productId) : null;
+  const html = `
+    <div class="modal">
+      <h3>${editing ? 'Edit Product' : 'Add ' + (category==='fertilizer'?'Fertilizer':'Pesticide') + ' Product'}</h3>
+      <div class="field"><label>Product Name</label><input id="pmName" type="text" value="${p?escapeHtml(p.name):''}"></div>
+      <div class="field"><label>Product Code</label><input id="pmCode" type="text" value="${p?escapeHtml(p.code):''}" placeholder="e.g. PST-001"></div>
+      <div class="field"><label>${editing ? 'Current Stock' : 'Starting Stock'}</label><input id="pmStock" type="number" min="0" value="${p?p.stock:0}"></div>
+      <div class="modal-actions">
+        <button class="btn btn-outline btn-sm" onclick="closeModal()">Cancel</button>
+        <button class="btn btn-primary btn-sm" onclick="saveProductModal('${category}','${productId||''}')">${editing?'Save Changes':'Add Product'}</button>
+      </div>
+    </div>`;
+  openModal(html);
+}
+
+async function saveProductModal(category, productId){
+  const name = document.getElementById('pmName').value.trim();
+  const code = document.getElementById('pmCode').value.trim();
+  const stock = parseInt(document.getElementById('pmStock').value,10) || 0;
+  if(!name || !code){ toast('Please fill in product name and code.', true); return; }
+  if(productId){
+    const p = DB.products.find(x=>x.id===productId);
+    const oldStock = p.stock;
+    p.name = name; p.code = code; p.stock = stock;
+    logHistory(name, 'Edit', stock-oldStock, stock);
+    toast(`Updated "${name}".`);
+  } else {
+    DB.products.push({ id: uid('p'), name, code, category, stock });
+    logHistory(name, 'Create', stock, stock);
+    toast(`Added "${name}" to ${category==='fertilizer'?'Fertilizer':'Pesticide'} stock.`);
+  }
+  await saveDB();
+  closeModal();
+  renderProductTable(category);
+  renderDashboard();
+  refillSelects();
+}
+
+/* ---------------- PURCHASE / SALES ---------------- */
+function refillSelects(){
+  const opts = DB.products.map(p=>`<option value="${p.id}">${escapeHtml(p.name)} (${p.category==='fertilizer'?'Fert':'Pest'}) — ${p.stock} in stock</option>`).join('');
+  const pp = document.getElementById('purchaseProduct'); const sp = document.getElementById('salesProduct');
+  if(pp){ pp.innerHTML = opts || '<option value="">No products</option>'; }
+  if(sp){ sp.innerHTML = opts || '<option value="">No products</option>'; }
+}
+function renderTxnForm(kind){
+  refillSelects();
+  if(kind==='purchase'){
+    document.getElementById('purchaseQty').value='';
+    document.getElementById('purchasePreview').textContent='';
+    document.getElementById('purchaseProduct').onchange = updatePurchasePreview;
+    document.getElementById('purchaseQty').oninput = updatePurchasePreview;
+    updatePurchasePreview();
+  } else {
+    document.getElementById('salesQty').value='';
+    document.getElementById('salesPreview').textContent='';
+    document.getElementById('salesProduct').onchange = updateSalesPreview;
+    document.getElementById('salesQty').oninput = updateSalesPreview;
+    updateSalesPreview();
+  }
+}
+function updatePurchasePreview(){
+  const p = DB.products.find(x=>x.id===document.getElementById('purchaseProduct').value);
+  const qty = parseInt(document.getElementById('purchaseQty').value,10)||0;
+  document.getElementById('purchasePreview').textContent = p ? `Current: ${p.stock} + New: ${qty} = Final: ${p.stock+qty}` : '';
+}
+function updateSalesPreview(){
+  const p = DB.products.find(x=>x.id===document.getElementById('salesProduct').value);
+  const qty = parseInt(document.getElementById('salesQty').value,10)||0;
+  document.getElementById('salesPreview').textContent = p ? `Current: ${p.stock} − Sold: ${qty} = Remaining: ${Math.max(p.stock-qty,p.stock)}` : '';
+  if(p){
+    const remaining = p.stock - qty;
+    document.getElementById('salesPreview').textContent = `Current: ${p.stock} − Sold: ${qty} = Remaining: ${remaining}`;
+    document.getElementById('salesPreview').style.color = remaining<0 ? 'var(--red)' : '#6b6350';
+  }
+}
+async function doPurchase(){
+  const id = document.getElementById('purchaseProduct').value;
+  const qty = parseInt(document.getElementById('purchaseQty').value,10);
+  const p = DB.products.find(x=>x.id===id);
+  if(!p){ toast('Please select a product.', true); return; }
+  if(!qty || qty<=0){ toast('Please enter a valid quantity.', true); return; }
+  p.stock += qty;
+  logHistory(p.name, 'Purchase', qty, p.stock);
+  await saveDB();
+  toast(`Purchase recorded: ${p.name} +${qty}. New stock: ${p.stock}`);
+  renderTxnForm('purchase');
+  renderDashboard();
+}
+async function doSale(){
+  const id = document.getElementById('salesProduct').value;
+  const qty = parseInt(document.getElementById('salesQty').value,10);
+  const p = DB.products.find(x=>x.id===id);
+  if(!p){ toast('Please select a product.', true); return; }
+  if(!qty || qty<=0){ toast('Please enter a valid quantity.', true); return; }
+  if(qty > p.stock){ toast(`Cannot sell more than available stock (${p.stock}).`, true); return; }
+  p.stock -= qty;
+  logHistory(p.name, 'Sale', qty, p.stock);
+  await saveDB();
+  toast(`Sale recorded: ${p.name} −${qty}. Remaining stock: ${p.stock}`);
+  renderTxnForm('sales');
+  renderDashboard();
+}
+
+/* ---------------- HISTORY ---------------- */
+function renderHistory(){
+  const q = (document.getElementById('histSearch').value||'').toLowerCase();
+  const filter = document.getElementById('histFilter').value;
+  let items = DB.history.filter(h => (h.product.toLowerCase().includes(q) || h.user.toLowerCase().includes(q)));
+  if(filter!=='all') items = items.filter(h=>h.action===filter);
+  const body = document.getElementById('histBody');
+  if(items.length===0){ body.innerHTML = `<tr><td colspan="7"><div class="empty-state">No history records found.</div></td></tr>`; return; }
+  body.innerHTML = items.map(h=>`
+    <tr>
+      <td class="mono">${h.date}</td><td class="mono">${h.time}</td><td>${escapeHtml(h.user)}</td>
+      <td>${escapeHtml(h.product)}</td><td>${actionIcon(h.action)} ${h.action}</td>
+      <td class="mono">${h.qty>0?'+':''}${h.qty}</td><td class="mono">${h.resultingStock}</td>
+    </tr>
+  `).join('');
+}
+
+/* ---------------- REPORTS ---------------- */
+function renderReport(){
+  const range = document.getElementById('reportRange').value;
+  const now = new Date();
+  let cutoff = null;
+  if(range==='daily') cutoff = new Date(now.getFullYear(),now.getMonth(),now.getDate());
+  if(range==='weekly') cutoff = new Date(now.getTime() - 7*24*3600*1000);
+  if(range==='monthly') cutoff = new Date(now.getTime() - 30*24*3600*1000);
+  if(range==='yearly') cutoff = new Date(now.getTime() - 365*24*3600*1000);
+
+  const inRange = DB.history.filter(h=>{
+    if(!cutoff) return true;
+    const hd = new Date(h.date+'T'+h.time+':00');
+    return hd >= cutoff;
+  });
+
+  const byProduct = {};
+  DB.products.forEach(p => byProduct[p.name] = {purchased:0, sold:0, category:p.category, stock:p.stock});
+  inRange.forEach(h=>{
+    if(!byProduct[h.product]) byProduct[h.product] = {purchased:0, sold:0, category:'—', stock:'—'};
+    if(h.action==='Purchase') byProduct[h.product].purchased += h.qty;
+    if(h.action==='Sale') byProduct[h.product].sold += h.qty;
+  });
+
+  const totalPurchased = Object.values(byProduct).reduce((a,v)=>a+v.purchased,0);
+  const totalSold = Object.values(byProduct).reduce((a,v)=>a+v.sold,0);
+  document.getElementById('reportCards').innerHTML = `
+    <div class="card"><div class="lbl">Transactions</div><div class="val">${inRange.length}</div></div>
+    <div class="card"><div class="lbl">Total Purchased</div><div class="val">${totalPurchased}</div></div>
+    <div class="card"><div class="lbl">Total Sold</div><div class="val">${totalSold}</div></div>
+  `;
+  const rows = Object.entries(byProduct);
+  document.getElementById('reportBody').innerHTML = rows.length ? rows.map(([name,v])=>`
+    <tr><td>${escapeHtml(name)}</td><td>${v.category==='fertilizer'?'Fertilizer':v.category==='pesticide'?'Pesticide':'—'}</td>
+    <td class="mono">${v.purchased}</td><td class="mono">${v.sold}</td><td class="mono">${v.stock}</td></tr>
+  `).join('') : `<tr><td colspan="5"><div class="empty-state">No data for this period.</div></td></tr>`;
+}
+function exportReportCSV(){
+  const rows = [['Product','Category','Purchased','Sold','Current Stock']];
+  document.querySelectorAll('#reportBody tr').forEach(tr=>{
+    const cells = Array.from(tr.querySelectorAll('td')).map(td=>td.textContent.trim());
+    if(cells.length===5) rows.push(cells);
+  });
+  const csv = rows.map(r=>r.map(c=>`"${c.replace(/"/g,'""')}"`).join(',')).join('\n');
+  const blob = new Blob([csv], {type:'text/csv'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = 'stock-report-'+nowParts().date+'.csv'; a.click();
+  URL.revokeObjectURL(url);
+}
+
+/* ---------------- USERS ---------------- */
+function renderUsers(){
+  document.getElementById('usersBody').innerHTML = DB.users.map(u=>`
+    <tr>
+      <td>${escapeHtml(u.fullname||'—')}</td><td>${escapeHtml(u.username)}</td>
+      <td><span class="pill">${u.role}</span></td>
+      <td><div class="actions-cell">
+        <button class="icon-btn edit" onclick="openUserModal('${u.username}')">Edit</button>
+        ${u.username!==currentUser.username ? `<button class="icon-btn del" onclick="deleteUser('${u.username}')">Delete</button>` : '<span class="small-muted">You</span>'}
+      </div></td>
+    </tr>`).join('');
+}
+function openUserModal(username){
+  if(currentUser.role!=='admin'){ toast('Only admin can manage users.', true); return; }
+  const editing = !!username;
+  const u = editing ? DB.users.find(x=>x.username===username) : null;
+  if(!editing && DB.users.length>=6){ toast('Maximum of 6 users reached.', true); return; }
+  const html = `
+    <div class="modal">
+      <h3>${editing?'Edit User':'Add User'}</h3>
+      <div class="field"><label>Full Name</label><input id="umName" type="text" value="${u?escapeHtml(u.fullname||''):''}"></div>
+      <div class="field"><label>Username</label><input id="umUser" type="text" value="${u?escapeHtml(u.username):''}" ${editing?'disabled':''}></div>
+      <div class="field"><label>Password ${editing?'(leave blank to keep current)':''}</label><div class="pw-wrap">
+        <input id="umPass" type="password">
+        <button type="button" class="pw-toggle" onclick="togglePwVisibility(this)" aria-label="Show or hide password">
+          <svg class="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"/><circle cx="12" cy="12" r="3"/></svg>
+          <svg class="i-eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.94 17.94A10.94 10.94 0 0112 19c-7 0-11-7-11-7a21.6 21.6 0 015.06-6.06M9.9 4.24A10.94 10.94 0 0112 4c7 0 11 7 11 7a21.6 21.6 0 01-3.22 4.31M14.12 14.12a3 3 0 11-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
+        </button>
+      </div></div>
+      <div class="field"><label>Role</label>
+        <select id="umRole"><option value="staff" ${u&&u.role==='staff'?'selected':''}>Staff</option><option value="admin" ${u&&u.role==='admin'?'selected':''}>Admin</option></select>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-outline btn-sm" onclick="closeModal()">Cancel</button>
+        <button class="btn btn-primary btn-sm" onclick="saveUserModal('${username||''}')">${editing?'Save':'Add User'}</button>
+      </div>
+    </div>`;
+  openModal(html);
+}
+async function saveUserModal(username){
+  const fullname = document.getElementById('umName').value.trim();
+  const newUsername = document.getElementById('umUser').value.trim();
+  const pass = document.getElementById('umPass').value;
+  const role = document.getElementById('umRole').value;
+  if(!fullname || !newUsername){ toast('Please fill in name and username.', true); return; }
+  if(username){
+    const u = DB.users.find(x=>x.username===username);
+    u.fullname = fullname; u.role = role;
+    if(pass) u.password = pass;
+    toast(`Updated user "${fullname}".`);
+  } else {
+    if(!pass){ toast('Please set a password.', true); return; }
+    if(DB.users.find(x=>x.username.toLowerCase()===newUsername.toLowerCase())){ toast('Username already exists.', true); return; }
+    DB.users.push({username:newUsername, password:pass, role, fullname});
+    toast(`Added user "${fullname}".`);
+  }
+  await saveDB();
+  closeModal();
+  renderUsers();
+}
+async function deleteUser(username){
+  showConfirmModal(`Remove user "${username}"?`, async ()=>{
+    DB.users = DB.users.filter(x=>x.username!==username);
+    await saveDB();
+    renderUsers();
+    toast('User removed.');
+  });
+}
+
+/* ---------------- SETTINGS ---------------- */
+function renderSettings(){
+  document.getElementById('setShopName').value = DB.settings.shopName;
+  document.getElementById('setLogoText').value = DB.settings.logoText;
+}
+async function saveShopSettings(){
+  DB.settings.shopName = document.getElementById('setShopName').value.trim() || 'My Shop';
+  DB.settings.logoText = (document.getElementById('setLogoText').value.trim() || 'SH').toUpperCase().slice(0,3);
+  await saveDB();
+  applyShopBranding();
+  toast('Shop details saved.');
+}
+function applyShopBranding(){
+  document.getElementById('brandShopName').textContent = DB.settings.shopName;
+  document.getElementById('sbShopName').textContent = DB.settings.shopName;
+  document.getElementById('sbLogo').textContent = DB.settings.logoText;
+  document.title = DB.settings.shopName + ' — Shop Stock Maintenance System';
+}
+async function changeMyPassword(){
+  const cur = document.getElementById('curPass').value;
+  const next = document.getElementById('newPass').value;
+  if(currentUser.password !== cur){ toast('Current password is incorrect.', true); return; }
+  if(!next){ toast('Please enter a new password.', true); return; }
+  currentUser.password = next;
+  await saveDB();
+  document.getElementById('curPass').value=''; document.getElementById('newPass').value='';
+  toast('Password updated.');
+}
+function downloadBackup(){
+  const blob = new Blob([JSON.stringify(DB,null,2)], {type:'application/json'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = 'shop-stock-backup-'+nowParts().date+'.json'; a.click();
+  URL.revokeObjectURL(url);
+}
+function restoreBackup(evt){
+  const file = evt.target.files[0];
+  if(!file) return;
+  const reader = new FileReader();
+  reader.onload = async function(e){
+    try{
+      const parsed = JSON.parse(e.target.result);
+      if(!parsed.users || !parsed.products){ throw new Error('bad format'); }
+      DB = parsed;
+      await saveDB();
+      toast('Backup restored successfully.');
+      applyShopBranding();
+      renderDashboard();
+    }catch(err){ toast('Invalid backup file.', true); }
+  };
+  reader.readAsText(file);
+}
+function resetAllData(){
+  showConfirmModal('This will permanently erase all products, history and users, and restore the default setup. Continue?', async ()=>{
+    DB = defaultDB();
+    await saveDB();
+    handleLogout();
+    toast('All data has been reset.');
+  });
+}
+
+/* ---------------- MODALS ---------------- */
+function openModal(html){ document.getElementById('modalRoot').innerHTML = `<div class="modal-overlay" onclick="if(event.target===this) closeModal()">${html}</div>`; }
+function closeModal(){ document.getElementById('modalRoot').innerHTML=''; }
+function showPromptModal(title, label, onSubmit){
+  openModal(`
+    <div class="modal">
+      <h3>${title}</h3>
+      <div class="field"><label>${label}</label><input id="promptInput" type="number" min="1" autofocus></div>
+      <div class="modal-actions">
+        <button class="btn btn-outline btn-sm" onclick="closeModal()">Cancel</button>
+        <button class="btn btn-primary btn-sm" onclick="submitPromptModal()">Confirm</button>
+      </div>
+    </div>`);
+  window._promptCallback = onSubmit;
+}
+function submitPromptModal(){
+  const val = document.getElementById('promptInput').value;
+  closeModal();
+  if(window._promptCallback) window._promptCallback(val);
+}
+function showConfirmModal(msg, onConfirm){
+  openModal(`
+    <div class="modal">
+      <h3>Please Confirm</h3>
+      <p style="font-size:14px;color:var(--ink-2);margin-bottom:18px;">${msg}</p>
+      <div class="modal-actions">
+        <button class="btn btn-outline btn-sm" onclick="closeModal()">Cancel</button>
+        <button class="btn btn-danger btn-sm" onclick="submitConfirmModal()">Confirm</button>
+      </div>
+    </div>`);
+  window._confirmCallback = onConfirm;
+}
+function submitConfirmModal(){
+  closeModal();
+  if(window._confirmCallback) window._confirmCallback();
+}
+
+/* ---------------- ENTER KEY SUPPORT ---------------- */
+document.addEventListener('keydown', function(e){
+  if(e.key==='Enter'){
+    if(document.getElementById('loginPane') && !document.getElementById('loginPane').classList.contains('hidden') && document.getElementById('loginScreen').style.display!=='none'){
+      handleLogin();
+    } else if(document.getElementById('signupPane') && !document.getElementById('signupPane').classList.contains('hidden')){
+      handleSignup();
+    } else if(document.getElementById('promptInput')){
+      submitPromptModal();
+    }
+  }
+});
+
+/* ---------------- INIT ---------------- */
+(async function init(){
+  await loadDB();
+  applyShopBranding();
+})();
+</script>
+</body>
+</html>
